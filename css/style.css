@@ -204,3 +204,34 @@ footer {
     font-size: 1.2rem;
     padding: 1rem;
 }
+ #btnTop, #btnDown, #btnAlert {
+    position: fixed;
+    right: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+}
+
+/* Posiciones separadas (uno encima del otro) */
+#btnTop {
+    bottom: 80px;
+    background-color: #007aff;
+}
+
+#btnDown {
+    bottom: 140px;
+    background-color: #34c759;
+}
+
+#btnAlert {
+    bottom: 200px;
+    background-color: #ff9500;
+}
+
+/* Ocultos al inicio */
+#btnTop, #btnDown {
+    display: none;
+}
